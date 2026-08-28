@@ -1,12 +1,26 @@
-# LeetCode 300
+# answerscode
 
 A structured collection of 300 data structures and algorithms problems organized around the patterns that repeatedly appear in software engineering interviews.
 
-This repository contains two separate implementations for each exercise:
+## Run the viewer
 
-`reference_solution.py` contains a prepared reference implementation and explanation used for studying.
+```bash
+python scripts/serve_viewer.py
+```
 
-`my_solution.py` contains only solutions I personally write after completing the corresponding problem on LeetCode.
+Then open the URL printed in the terminal, usually:
+
+http://127.0.0.1:8765/
+
+If that port is busy, the app picks the next free port automatically.
+
+Left pane: explanation. Right pane: terminal-style Python solution. My Solution is auto-filled from the reference so you can read a working answer immediately.
+
+This repository contains two implementations for each exercise:
+
+`reference_solution.py` is the prepared study answer.
+
+`my_solution.py` is auto-filled from that reference for the viewer. It is a study copy, not proof that I solved the problem myself. Personal completion still starts at 0 / 300 until I mark problems SOLVED after doing them on LeetCode.
 
 Progress below tracks my personal completion, not the existence of the reference implementations.
 
@@ -15,18 +29,19 @@ Progress below tracks my personal completion, not the existence of the reference
 Every problem directory has both files on purpose:
 
 - **`reference_solution.py`** is an answer key. It was generated while this repository was prepared so I can review an interview-quality approach after I have attempted the problem myself.
-- **`my_solution.py`** starts as a placeholder. I paste my own Accepted LeetCode solution there. A filled-in reference file never means I have solved the problem.
+- **`my_solution.py`** is auto-filled from the reference for the answerscode viewer. Treat it as a study copy. Swap in your own Accepted LeetCode code when you solve it independently.
 
 Do not treat a reference implementation as personal work. If I needed the reference to finish, the honest status is `REVIEW`, not `SOLVED`.
 
 ## How I use this repository
 
-1. Run `python scripts/next_problem.py` to get the next unfinished problem.
-2. Open the linked LeetCode page and solve it independently.
-3. After I get Accepted, paste my code into `my_solution.py`.
-4. Compare with `reference_solution.py` and the problem README.
-5. Update `Personal Status` in that problem's README.
-6. Run `python scripts/update_progress.py` to refresh totals.
+1. Run `python scripts/serve_viewer.py` to browse explanations and reference code.
+2. Run `python scripts/next_problem.py` to get the next unfinished problem.
+3. Open the linked LeetCode page and solve it independently.
+4. After I get Accepted, paste my code into `my_solution.py`.
+5. Compare with `reference_solution.py` and the problem README.
+6. Update `Personal Status` in that problem's README.
+7. Run `python scripts/update_progress.py` to refresh totals.
 
 I study the problems on LeetCode. This repo is the answer key, the notes, and the tracker.
 
@@ -448,6 +463,7 @@ Each problem lives in `solutions/<pattern>/<sprint>-<slug>/` and always contains
 ## Scripts
 
 ```bash
+python scripts/serve_viewer.py
 python scripts/next_problem.py
 python scripts/next_problem.py --category graphs
 python scripts/next_problem.py --difficulty medium
@@ -455,6 +471,8 @@ python scripts/problem.py 47
 python scripts/update_progress.py
 python scripts/validate_repo.py
 ```
+
+`python scripts/serve_viewer.py` starts **answerscode**: explanation on the left, terminal-style Python on the right, `my_solution.py` auto-filled.
 
 See [scripts/README.md](scripts/README.md) for details.
 

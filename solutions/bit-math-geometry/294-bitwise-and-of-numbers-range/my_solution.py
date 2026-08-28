@@ -1,7 +1,18 @@
 """
-My personal implementation.
+answerscode study copy.
 
-Paste my LeetCode Accepted solution here after solving the problem independently.
+Auto-filled from reference_solution.py so the viewer can show a working solution.
+This is not an independently written personal solution.
+Replace this with your own LeetCode Accepted code after you solve the problem independently.
 
-Status: TODO
+Status: REVIEW
 """
+
+class Solution:
+    def rangeBitwiseAnd(self, left: int, right: int) -> int:
+        shift = 0
+        while left != right:
+            left >>= 1
+            right >>= 1
+            shift += 1
+        return left << shift

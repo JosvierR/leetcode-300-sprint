@@ -35,6 +35,16 @@ Reads `Personal Status` from each problem README, then updates:
 
 Only `SOLVED` and `MASTERED` count as personal completion. A present `reference_solution.py` is ignored.
 
+## Study viewer (answerscode)
+
+```bash
+python scripts/serve_viewer.py
+```
+
+Opens **answerscode** at `http://127.0.0.1:8765/` (or the next free port).
+
+Left pane is the explanation. Right pane is a terminal-style Python view. `my_solution.py` is auto-filled from the reference.
+
 ## Validate the repository
 
 ```bash

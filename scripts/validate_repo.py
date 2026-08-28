@@ -12,15 +12,6 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import ROOT, load_problems, personal_status, problem_dir
 
-EXPECTED_PLACEHOLDER = '''"""
-My personal implementation.
-
-Paste my LeetCode Accepted solution here after solving the problem independently.
-
-Status: TODO
-"""
-'''
-
 ALLOWED_STATUSES = {"TODO", "ATTEMPTED", "REVIEW", "SOLVED", "MASTERED"}
 
 
@@ -119,15 +110,21 @@ def validate() -> list[str]:
         else:
             personal_count += 1
             body = mine.read_text(encoding="utf-8")
-            if body.strip() == EXPECTED_PLACEHOLDER.strip():
-                placeholder_ok_count += 1
+            if not body.strip():
+                fail(errors, f"{rel}/my_solution.py is empty")
             else:
-                # After the user starts solving, a non-placeholder is allowed,
-                # but the initial repository must keep the placeholder.
-                if "Status: TODO" in body and "class " not in body and "def " not in body:
-                    placeholder_ok_count += 1
+                try:
+                    ast.parse(body)
+                except SyntaxError as exc:
+                    fail(errors, f"{rel}/my_solution.py syntax error: {exc}")
                 else:
-                    fail(errors, f"{rel}/my_solution.py is not the required placeholder")
+                    if (
+                        "class " not in body
+                        and "def " not in body
+                        and "Status: TODO" not in body
+                    ):
+                        fail(errors, f"{rel}/my_solution.py has no implementation")
+                    placeholder_ok_count += 1
 
         try:
             status = personal_status(problem)

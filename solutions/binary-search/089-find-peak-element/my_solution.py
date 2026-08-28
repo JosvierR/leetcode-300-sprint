@@ -1,7 +1,22 @@
 """
-My personal implementation.
+answerscode study copy.
 
-Paste my LeetCode Accepted solution here after solving the problem independently.
+Auto-filled from reference_solution.py so the viewer can show a working solution.
+This is not an independently written personal solution.
+Replace this with your own LeetCode Accepted code after you solve the problem independently.
 
-Status: TODO
+Status: REVIEW
 """
+
+from typing import List
+
+class Solution:
+    def findPeakElement(self, nums: List[int]) -> int:
+        lo, hi = 0, len(nums) - 1
+        while lo < hi:
+            mid = (lo + hi) // 2
+            if nums[mid] < nums[mid + 1]:
+                lo = mid + 1
+            else:
+                hi = mid
+        return lo

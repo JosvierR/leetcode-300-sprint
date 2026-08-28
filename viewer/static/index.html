@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>answerscode</title>
+    <link rel="icon" href="/favicon.ico" type="image/svg+xml" />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <div class="brand">
+          <span class="logo">&lt;/&gt;</span>
+          <div class="brand-text">
+            <strong>answerscode</strong>
+            <span>300 interview answers</span>
+          </div>
+        </div>
+        <div class="progress-wrap">
+          <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+          <span id="loaded-count">300 / 300</span>
+        </div>
+      </header>
+
+      <div class="shell">
+        <aside class="rail">
+          <div class="rail-search">
+            <label class="search-wrap">
+              <span class="search-icon">⌘K</span>
+              <input id="search" type="search" placeholder="Search problems" autocomplete="off" spellcheck="false" />
+            </label>
+          </div>
+          <div class="filters">
+            <button class="chip active" data-difficulty="all">All</button>
+            <button class="chip easy" data-difficulty="Easy">Easy</button>
+            <button class="chip medium" data-difficulty="Medium">Medium</button>
+            <button class="chip hard" data-difficulty="Hard">Hard</button>
+          </div>
+          <select id="category" class="category-select">
+            <option value="all">All patterns</option>
+          </select>
+          <div class="list-meta"><span id="list-count">0 problems</span></div>
+          <div class="problem-list" id="problem-list" role="listbox"></div>
+        </aside>
+
+        <section class="workspace">
+          <div class="problem-head">
+            <div>
+              <div class="title-row">
+                <h1 id="problem-title">Loading…</h1>
+                <span class="status-pill" id="status-pill">TODO</span>
+              </div>
+              <div class="head-tags">
+                <span class="diff" id="problem-diff"></span>
+                <span class="dot">·</span>
+                <span class="pattern" id="problem-pattern"></span>
+                <span class="dot">·</span>
+                <span class="lc-num" id="problem-lc"></span>
+              </div>
+            </div>
+            <a class="ghost-btn" id="leetcode-link" href="#" target="_blank" rel="noopener noreferrer">Open LeetCode</a>
+          </div>
+
+          <div class="split" id="split">
+            <article class="pane pane-left">
+              <div class="pane-title">How it works</div>
+              <div class="markdown" id="readme"></div>
+            </article>
+            <div class="divider" id="divider"></div>
+            <article class="pane pane-right">
+              <div class="term" id="term">
+                <div class="term-bar">
+                  <div class="traffic" aria-hidden="true">
+                    <span class="red"></span><span class="yellow"></span><span class="green"></span>
+                  </div>
+                  <div class="tabs">
+                    <button class="tab" data-source="reference">reference_solution.py</button>
+                    <button class="tab active" data-source="mine" id="mine-tab">my_solution.py</button>
+                  </div>
+                  <div class="term-actions">
+                    <span class="term-lang">python3</span>
+                    <button id="copy-btn" class="ghost-btn" type="button">Copy</button>
+                  </div>
+                </div>
+                <div class="term-prompt" id="term-prompt">answerscode ~/solutions — cat my_solution.py</div>
+                <pre class="term-body" id="code-view"><code id="code"></code></pre>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </div>
+    <div id="toast" class="toast" hidden></div>
+    <script src="/static/app.js"></script>
+  </body>
+</html>

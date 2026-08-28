@@ -1,7 +1,17 @@
 """
-My personal implementation.
+answerscode study copy.
 
-Paste my LeetCode Accepted solution here after solving the problem independently.
+Auto-filled from reference_solution.py so the viewer can show a working solution.
+This is not an independently written personal solution.
+Replace this with your own LeetCode Accepted code after you solve the problem independently.
 
-Status: TODO
+Status: REVIEW
 """
+
+class Solution:
+    def trailingZeroes(self, n: int) -> int:
+        zeros = 0
+        while n > 0:
+            n //= 5
+            zeros += n
+        return zeros
