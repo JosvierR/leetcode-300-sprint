@@ -1,0 +1,22 @@
+# Stack & Monotonic Stack (20 problems)
+
+061 | LC 20 | Valid Parentheses | Easy | https://leetcode.com/problems/valid-parentheses/ | solutions/stack-monotonic/061-valid-parentheses
+062 | LC 155 | Min Stack | Medium | https://leetcode.com/problems/min-stack/ | solutions/stack-monotonic/062-min-stack
+063 | LC 150 | Evaluate Reverse Polish Notation | Medium | https://leetcode.com/problems/evaluate-reverse-polish-notation/ | solutions/stack-monotonic/063-evaluate-reverse-polish-notation
+064 | LC 22 | Generate Parentheses | Medium | https://leetcode.com/problems/generate-parentheses/ | solutions/stack-monotonic/064-generate-parentheses
+065 | LC 739 | Daily Temperatures | Medium | https://leetcode.com/problems/daily-temperatures/ | solutions/stack-monotonic/065-daily-temperatures
+066 | LC 853 | Car Fleet | Medium | https://leetcode.com/problems/car-fleet/ | solutions/stack-monotonic/066-car-fleet
+067 | LC 84 | Largest Rectangle in Histogram | Hard | https://leetcode.com/problems/largest-rectangle-in-histogram/ | solutions/stack-monotonic/067-largest-rectangle-in-histogram
+068 | LC 735 | Asteroid Collision | Medium | https://leetcode.com/problems/asteroid-collision/ | solutions/stack-monotonic/068-asteroid-collision
+069 | LC 394 | Decode String | Medium | https://leetcode.com/problems/decode-string/ | solutions/stack-monotonic/069-decode-string
+070 | LC 71 | Simplify Path | Medium | https://leetcode.com/problems/simplify-path/ | solutions/stack-monotonic/070-simplify-path
+071 | LC 224 | Basic Calculator | Hard | https://leetcode.com/problems/basic-calculator/ | solutions/stack-monotonic/071-basic-calculator
+072 | LC 227 | Basic Calculator II | Medium | https://leetcode.com/problems/basic-calculator-ii/ | solutions/stack-monotonic/072-basic-calculator-ii
+073 | LC 402 | Remove K Digits | Medium | https://leetcode.com/problems/remove-k-digits/ | solutions/stack-monotonic/073-remove-k-digits
+074 | LC 456 | 132 Pattern | Medium | https://leetcode.com/problems/132-pattern/ | solutions/stack-monotonic/074-132-pattern
+075 | LC 496 | Next Greater Element I | Easy | https://leetcode.com/problems/next-greater-element-i/ | solutions/stack-monotonic/075-next-greater-element-i
+076 | LC 503 | Next Greater Element II | Medium | https://leetcode.com/problems/next-greater-element-ii/ | solutions/stack-monotonic/076-next-greater-element-ii
+077 | LC 901 | Online Stock Span | Medium | https://leetcode.com/problems/online-stock-span/ | solutions/stack-monotonic/077-online-stock-span
+078 | LC 907 | Sum of Subarray Minimums | Medium | https://leetcode.com/problems/sum-of-subarray-minimums/ | solutions/stack-monotonic/078-sum-of-subarray-minimums
+079 | LC 1047 | Remove All Adjacent Duplicates In String | Easy | https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/ | solutions/stack-monotonic/079-remove-all-adjacent-duplicates-in-string
+080 | LC 636 | Exclusive Time of Functions | Medium | https://leetcode.com/problems/exclusive-time-of-functions/ | solutions/stack-monotonic/080-exclusive-time-of-functions

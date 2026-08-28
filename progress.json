@@ -1,0 +1,64 @@
+{
+  "todo": 300,
+  "attempted": 0,
+  "review": 0,
+  "solved": 0,
+  "mastered": 0,
+  "personalCompletion": 0,
+  "total": 300,
+  "note": "Personal completion counts only SOLVED and MASTERED. Reference solutions do not count.",
+  "categories": {
+    "Arrays & Hashing": {
+      "solved": 0,
+      "total": 30
+    },
+    "Two Pointers": {
+      "solved": 0,
+      "total": 15
+    },
+    "Sliding Window": {
+      "solved": 0,
+      "total": 15
+    },
+    "Stack & Monotonic Stack": {
+      "solved": 0,
+      "total": 20
+    },
+    "Binary Search": {
+      "solved": 0,
+      "total": 20
+    },
+    "Linked Lists": {
+      "solved": 0,
+      "total": 20
+    },
+    "Trees & BST": {
+      "solved": 0,
+      "total": 30
+    },
+    "Heap / Intervals / Greedy": {
+      "solved": 0,
+      "total": 20
+    },
+    "Graphs": {
+      "solved": 0,
+      "total": 35
+    },
+    "Backtracking & Tries": {
+      "solved": 0,
+      "total": 20
+    },
+    "1-D Dynamic Programming": {
+      "solved": 0,
+      "total": 25
+    },
+    "2-D Dynamic Programming": {
+      "solved": 0,
+      "total": 20
+    },
+    "Bit Manipulation / Math / Geometry": {
+      "solved": 0,
+      "total": 30
+    }
+  }
+}

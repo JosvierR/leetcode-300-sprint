@@ -1,0 +1,32 @@
+# Arrays & Hashing (30 problems)
+
+001 | LC 1 | Two Sum | Easy | https://leetcode.com/problems/two-sum/ | solutions/arrays-hashing/001-two-sum
+002 | LC 217 | Contains Duplicate | Easy | https://leetcode.com/problems/contains-duplicate/ | solutions/arrays-hashing/002-contains-duplicate
+003 | LC 242 | Valid Anagram | Easy | https://leetcode.com/problems/valid-anagram/ | solutions/arrays-hashing/003-valid-anagram
+004 | LC 49 | Group Anagrams | Medium | https://leetcode.com/problems/group-anagrams/ | solutions/arrays-hashing/004-group-anagrams
+005 | LC 347 | Top K Frequent Elements | Medium | https://leetcode.com/problems/top-k-frequent-elements/ | solutions/arrays-hashing/005-top-k-frequent-elements
+006 | LC 238 | Product of Array Except Self | Medium | https://leetcode.com/problems/product-of-array-except-self/ | solutions/arrays-hashing/006-product-of-array-except-self
+007 | LC 36 | Valid Sudoku | Medium | https://leetcode.com/problems/valid-sudoku/ | solutions/arrays-hashing/007-valid-sudoku
+008 | LC 128 | Longest Consecutive Sequence | Medium | https://leetcode.com/problems/longest-consecutive-sequence/ | solutions/arrays-hashing/008-longest-consecutive-sequence
+009 | LC 169 | Majority Element | Easy | https://leetcode.com/problems/majority-element/ | solutions/arrays-hashing/009-majority-element
+010 | LC 268 | Missing Number | Easy | https://leetcode.com/problems/missing-number/ | solutions/arrays-hashing/010-missing-number
+011 | LC 448 | Find All Numbers Disappeared in an Array | Easy | https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/ | solutions/arrays-hashing/011-find-all-numbers-disappeared-in-an-array
+012 | LC 136 | Single Number | Easy | https://leetcode.com/problems/single-number/ | solutions/arrays-hashing/012-single-number
+013 | LC 349 | Intersection of Two Arrays | Easy | https://leetcode.com/problems/intersection-of-two-arrays/ | solutions/arrays-hashing/013-intersection-of-two-arrays
+014 | LC 350 | Intersection of Two Arrays II | Easy | https://leetcode.com/problems/intersection-of-two-arrays-ii/ | solutions/arrays-hashing/014-intersection-of-two-arrays-ii
+015 | LC 202 | Happy Number | Easy | https://leetcode.com/problems/happy-number/ | solutions/arrays-hashing/015-happy-number
+016 | LC 205 | Isomorphic Strings | Easy | https://leetcode.com/problems/isomorphic-strings/ | solutions/arrays-hashing/016-isomorphic-strings
+017 | LC 290 | Word Pattern | Easy | https://leetcode.com/problems/word-pattern/ | solutions/arrays-hashing/017-word-pattern
+018 | LC 383 | Ransom Note | Easy | https://leetcode.com/problems/ransom-note/ | solutions/arrays-hashing/018-ransom-note
+019 | LC 13 | Roman to Integer | Easy | https://leetcode.com/problems/roman-to-integer/ | solutions/arrays-hashing/019-roman-to-integer
+020 | LC 12 | Integer to Roman | Medium | https://leetcode.com/problems/integer-to-roman/ | solutions/arrays-hashing/020-integer-to-roman
+021 | LC 14 | Longest Common Prefix | Easy | https://leetcode.com/problems/longest-common-prefix/ | solutions/arrays-hashing/021-longest-common-prefix
+022 | LC 41 | First Missing Positive | Hard | https://leetcode.com/problems/first-missing-positive/ | solutions/arrays-hashing/022-first-missing-positive
+023 | LC 73 | Set Matrix Zeroes | Medium | https://leetcode.com/problems/set-matrix-zeroes/ | solutions/arrays-hashing/023-set-matrix-zeroes
+024 | LC 48 | Rotate Image | Medium | https://leetcode.com/problems/rotate-image/ | solutions/arrays-hashing/024-rotate-image
+025 | LC 54 | Spiral Matrix | Medium | https://leetcode.com/problems/spiral-matrix/ | solutions/arrays-hashing/025-spiral-matrix
+026 | LC 59 | Spiral Matrix II | Medium | https://leetcode.com/problems/spiral-matrix-ii/ | solutions/arrays-hashing/026-spiral-matrix-ii
+027 | LC 118 | Pascal's Triangle | Easy | https://leetcode.com/problems/pascals-triangle/ | solutions/arrays-hashing/027-pascal-s-triangle
+028 | LC 88 | Merge Sorted Array | Easy | https://leetcode.com/problems/merge-sorted-array/ | solutions/arrays-hashing/028-merge-sorted-array
+029 | LC 27 | Remove Element | Easy | https://leetcode.com/problems/remove-element/ | solutions/arrays-hashing/029-remove-element
+030 | LC 75 | Sort Colors | Medium | https://leetcode.com/problems/sort-colors/ | solutions/arrays-hashing/030-sort-colors

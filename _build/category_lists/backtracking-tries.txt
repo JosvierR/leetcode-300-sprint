@@ -1,0 +1,22 @@
+# Backtracking & Tries (20 problems)
+
+206 | LC 78 | Subsets | Medium | https://leetcode.com/problems/subsets/ | solutions/backtracking-tries/206-subsets
+207 | LC 39 | Combination Sum | Medium | https://leetcode.com/problems/combination-sum/ | solutions/backtracking-tries/207-combination-sum
+208 | LC 46 | Permutations | Medium | https://leetcode.com/problems/permutations/ | solutions/backtracking-tries/208-permutations
+209 | LC 90 | Subsets II | Medium | https://leetcode.com/problems/subsets-ii/ | solutions/backtracking-tries/209-subsets-ii
+210 | LC 40 | Combination Sum II | Medium | https://leetcode.com/problems/combination-sum-ii/ | solutions/backtracking-tries/210-combination-sum-ii
+211 | LC 79 | Word Search | Medium | https://leetcode.com/problems/word-search/ | solutions/backtracking-tries/211-word-search
+212 | LC 131 | Palindrome Partitioning | Medium | https://leetcode.com/problems/palindrome-partitioning/ | solutions/backtracking-tries/212-palindrome-partitioning
+213 | LC 17 | Letter Combinations of a Phone Number | Medium | https://leetcode.com/problems/letter-combinations-of-a-phone-number/ | solutions/backtracking-tries/213-letter-combinations-of-a-phone-number
+214 | LC 51 | N Queens | Hard | https://leetcode.com/problems/n-queens/ | solutions/backtracking-tries/214-n-queens
+215 | LC 52 | N Queens II | Hard | https://leetcode.com/problems/n-queens-ii/ | solutions/backtracking-tries/215-n-queens-ii
+216 | LC 77 | Combinations | Medium | https://leetcode.com/problems/combinations/ | solutions/backtracking-tries/216-combinations
+217 | LC 47 | Permutations II | Medium | https://leetcode.com/problems/permutations-ii/ | solutions/backtracking-tries/217-permutations-ii
+218 | LC 93 | Restore IP Addresses | Medium | https://leetcode.com/problems/restore-ip-addresses/ | solutions/backtracking-tries/218-restore-ip-addresses
+219 | LC 698 | Partition to K Equal Sum Subsets | Medium | https://leetcode.com/problems/partition-to-k-equal-sum-subsets/ | solutions/backtracking-tries/219-partition-to-k-equal-sum-subsets
+220 | LC 473 | Matchsticks to Square | Medium | https://leetcode.com/problems/matchsticks-to-square/ | solutions/backtracking-tries/220-matchsticks-to-square
+221 | LC 208 | Implement Trie Prefix Tree | Medium | https://leetcode.com/problems/implement-trie-prefix-tree/ | solutions/backtracking-tries/221-implement-trie-prefix-tree
+222 | LC 211 | Design Add and Search Words Data Structure | Medium | https://leetcode.com/problems/design-add-and-search-words-data-structure/ | solutions/backtracking-tries/222-design-add-and-search-words-data-structure
+223 | LC 212 | Word Search II | Hard | https://leetcode.com/problems/word-search-ii/ | solutions/backtracking-tries/223-word-search-ii
+224 | LC 421 | Maximum XOR of Two Numbers in an Array | Medium | https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array/ | solutions/backtracking-tries/224-maximum-xor-of-two-numbers-in-an-array
+225 | LC 648 | Replace Words | Medium | https://leetcode.com/problems/replace-words/ | solutions/backtracking-tries/225-replace-words

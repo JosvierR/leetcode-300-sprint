@@ -1,0 +1,32 @@
+# Bit Manipulation / Math / Geometry (30 problems)
+
+271 | LC 191 | Number of 1 Bits | Easy | https://leetcode.com/problems/number-of-1-bits/ | solutions/bit-math-geometry/271-number-of-1-bits
+272 | LC 338 | Counting Bits | Easy | https://leetcode.com/problems/counting-bits/ | solutions/bit-math-geometry/272-counting-bits
+273 | LC 190 | Reverse Bits | Easy | https://leetcode.com/problems/reverse-bits/ | solutions/bit-math-geometry/273-reverse-bits
+274 | LC 371 | Sum of Two Integers | Medium | https://leetcode.com/problems/sum-of-two-integers/ | solutions/bit-math-geometry/274-sum-of-two-integers
+275 | LC 7 | Reverse Integer | Medium | https://leetcode.com/problems/reverse-integer/ | solutions/bit-math-geometry/275-reverse-integer
+276 | LC 50 | Pow(x, n) | Medium | https://leetcode.com/problems/powx-n/ | solutions/bit-math-geometry/276-powx-n
+277 | LC 43 | Multiply Strings | Medium | https://leetcode.com/problems/multiply-strings/ | solutions/bit-math-geometry/277-multiply-strings
+278 | LC 66 | Plus One | Easy | https://leetcode.com/problems/plus-one/ | solutions/bit-math-geometry/278-plus-one
+279 | LC 67 | Add Binary | Easy | https://leetcode.com/problems/add-binary/ | solutions/bit-math-geometry/279-add-binary
+280 | LC 171 | Excel Sheet Column Number | Easy | https://leetcode.com/problems/excel-sheet-column-number/ | solutions/bit-math-geometry/280-excel-sheet-column-number
+281 | LC 172 | Factorial Trailing Zeroes | Medium | https://leetcode.com/problems/factorial-trailing-zeroes/ | solutions/bit-math-geometry/281-factorial-trailing-zeroes
+282 | LC 9 | Palindrome Number | Easy | https://leetcode.com/problems/palindrome-number/ | solutions/bit-math-geometry/282-palindrome-number
+283 | LC 189 | Rotate Array | Medium | https://leetcode.com/problems/rotate-array/ | solutions/bit-math-geometry/283-rotate-array
+284 | LC 149 | Max Points on a Line | Hard | https://leetcode.com/problems/max-points-on-a-line/ | solutions/bit-math-geometry/284-max-points-on-a-line
+285 | LC 2013 | Detect Squares | Medium | https://leetcode.com/problems/detect-squares/ | solutions/bit-math-geometry/285-detect-squares
+286 | LC 223 | Rectangle Area | Medium | https://leetcode.com/problems/rectangle-area/ | solutions/bit-math-geometry/286-rectangle-area
+287 | LC 263 | Ugly Number | Easy | https://leetcode.com/problems/ugly-number/ | solutions/bit-math-geometry/287-ugly-number
+288 | LC 258 | Add Digits | Easy | https://leetcode.com/problems/add-digits/ | solutions/bit-math-geometry/288-add-digits
+289 | LC 528 | Random Pick with Weight | Medium | https://leetcode.com/problems/random-pick-with-weight/ | solutions/bit-math-geometry/289-random-pick-with-weight
+290 | LC 380 | Insert Delete GetRandom O(1) | Medium | https://leetcode.com/problems/insert-delete-getrandom-o1/ | solutions/bit-math-geometry/290-insert-delete-getrandom-o1
+291 | LC 384 | Shuffle an Array | Medium | https://leetcode.com/problems/shuffle-an-array/ | solutions/bit-math-geometry/291-shuffle-an-array
+292 | LC 389 | Find the Difference | Easy | https://leetcode.com/problems/find-the-difference/ | solutions/bit-math-geometry/292-find-the-difference
+293 | LC 461 | Hamming Distance | Easy | https://leetcode.com/problems/hamming-distance/ | solutions/bit-math-geometry/293-hamming-distance
+294 | LC 201 | Bitwise AND of Numbers Range | Medium | https://leetcode.com/problems/bitwise-and-of-numbers-range/ | solutions/bit-math-geometry/294-bitwise-and-of-numbers-range
+295 | LC 633 | Sum of Two Squares | Medium | https://leetcode.com/problems/sum-of-square-numbers/ | solutions/bit-math-geometry/295-sum-of-two-squares
+296 | LC 65 | Valid Number | Hard | https://leetcode.com/problems/valid-number/ | solutions/bit-math-geometry/296-valid-number
+297 | LC 166 | Fraction to Recurring Decimal | Medium | https://leetcode.com/problems/fraction-to-recurring-decimal/ | solutions/bit-math-geometry/297-fraction-to-recurring-decimal
+298 | LC 8 | String to Integer atoi | Medium | https://leetcode.com/problems/string-to-integer-atoi/ | solutions/bit-math-geometry/298-string-to-integer-atoi
+299 | LC 204 | Count Primes | Medium | https://leetcode.com/problems/count-primes/ | solutions/bit-math-geometry/299-count-primes
+300 | LC 1041 | Robot Bounded In Circle | Medium | https://leetcode.com/problems/robot-bounded-in-circle/ | solutions/bit-math-geometry/300-robot-bounded-in-circle

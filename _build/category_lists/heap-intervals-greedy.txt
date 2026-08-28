@@ -1,0 +1,22 @@
+# Heap / Intervals / Greedy (20 problems)
+
+151 | LC 215 | Kth Largest Element in an Array | Medium | https://leetcode.com/problems/kth-largest-element-in-an-array/ | solutions/heap-intervals-greedy/151-kth-largest-element-in-an-array
+152 | LC 973 | K Closest Points to Origin | Medium | https://leetcode.com/problems/k-closest-points-to-origin/ | solutions/heap-intervals-greedy/152-k-closest-points-to-origin
+153 | LC 295 | Find Median from Data Stream | Hard | https://leetcode.com/problems/find-median-from-data-stream/ | solutions/heap-intervals-greedy/153-find-median-from-data-stream
+154 | LC 621 | Task Scheduler | Medium | https://leetcode.com/problems/task-scheduler/ | solutions/heap-intervals-greedy/154-task-scheduler
+155 | LC 355 | Design Twitter | Medium | https://leetcode.com/problems/design-twitter/ | solutions/heap-intervals-greedy/155-design-twitter
+156 | LC 1046 | Last Stone Weight | Easy | https://leetcode.com/problems/last-stone-weight/ | solutions/heap-intervals-greedy/156-last-stone-weight
+157 | LC 56 | Merge Intervals | Medium | https://leetcode.com/problems/merge-intervals/ | solutions/heap-intervals-greedy/157-merge-intervals
+158 | LC 57 | Insert Interval | Medium | https://leetcode.com/problems/insert-interval/ | solutions/heap-intervals-greedy/158-insert-interval
+159 | LC 435 | Non overlapping Intervals | Medium | https://leetcode.com/problems/non-overlapping-intervals/ | solutions/heap-intervals-greedy/159-non-overlapping-intervals
+160 | LC 729 | My Calendar I | Medium | https://leetcode.com/problems/my-calendar-i/ | solutions/heap-intervals-greedy/160-my-calendar-i
+161 | LC 2406 | Divide Intervals Into Minimum Number of Groups | Medium | https://leetcode.com/problems/divide-intervals-into-minimum-number-of-groups/ | solutions/heap-intervals-greedy/161-divide-intervals-into-minimum-number-of-groups
+162 | LC 452 | Minimum Number of Arrows to Burst Balloons | Medium | https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/ | solutions/heap-intervals-greedy/162-minimum-number-of-arrows-to-burst-balloons
+163 | LC 55 | Jump Game | Medium | https://leetcode.com/problems/jump-game/ | solutions/heap-intervals-greedy/163-jump-game
+164 | LC 45 | Jump Game II | Medium | https://leetcode.com/problems/jump-game-ii/ | solutions/heap-intervals-greedy/164-jump-game-ii
+165 | LC 134 | Gas Station | Medium | https://leetcode.com/problems/gas-station/ | solutions/heap-intervals-greedy/165-gas-station
+166 | LC 846 | Hand of Straights | Medium | https://leetcode.com/problems/hand-of-straights/ | solutions/heap-intervals-greedy/166-hand-of-straights
+167 | LC 763 | Partition Labels | Medium | https://leetcode.com/problems/partition-labels/ | solutions/heap-intervals-greedy/167-partition-labels
+168 | LC 1899 | Merge Triplets to Form Target Triplet | Medium | https://leetcode.com/problems/merge-triplets-to-form-target-triplet/ | solutions/heap-intervals-greedy/168-merge-triplets-to-form-target-triplet
+169 | LC 53 | Maximum Subarray | Medium | https://leetcode.com/problems/maximum-subarray/ | solutions/heap-intervals-greedy/169-maximum-subarray
+170 | LC 152 | Maximum Product Subarray | Medium | https://leetcode.com/problems/maximum-product-subarray/ | solutions/heap-intervals-greedy/170-maximum-product-subarray

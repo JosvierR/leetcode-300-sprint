@@ -1,0 +1,27 @@
+# 1-D Dynamic Programming (25 problems)
+
+226 | LC 70 | Climbing Stairs | Easy | https://leetcode.com/problems/climbing-stairs/ | solutions/dynamic-programming-1d/226-climbing-stairs
+227 | LC 746 | Min Cost Climbing Stairs | Easy | https://leetcode.com/problems/min-cost-climbing-stairs/ | solutions/dynamic-programming-1d/227-min-cost-climbing-stairs
+228 | LC 198 | House Robber | Medium | https://leetcode.com/problems/house-robber/ | solutions/dynamic-programming-1d/228-house-robber
+229 | LC 213 | House Robber II | Medium | https://leetcode.com/problems/house-robber-ii/ | solutions/dynamic-programming-1d/229-house-robber-ii
+230 | LC 5 | Longest Palindromic Substring | Medium | https://leetcode.com/problems/longest-palindromic-substring/ | solutions/dynamic-programming-1d/230-longest-palindromic-substring
+231 | LC 647 | Palindromic Substrings | Medium | https://leetcode.com/problems/palindromic-substrings/ | solutions/dynamic-programming-1d/231-palindromic-substrings
+232 | LC 91 | Decode Ways | Medium | https://leetcode.com/problems/decode-ways/ | solutions/dynamic-programming-1d/232-decode-ways
+233 | LC 322 | Coin Change | Medium | https://leetcode.com/problems/coin-change/ | solutions/dynamic-programming-1d/233-coin-change
+234 | LC 413 | Arithmetic Slices | Medium | https://leetcode.com/problems/arithmetic-slices/ | solutions/dynamic-programming-1d/234-arithmetic-slices
+235 | LC 139 | Word Break | Medium | https://leetcode.com/problems/word-break/ | solutions/dynamic-programming-1d/235-word-break
+236 | LC 300 | Longest Increasing Subsequence | Medium | https://leetcode.com/problems/longest-increasing-subsequence/ | solutions/dynamic-programming-1d/236-longest-increasing-subsequence
+237 | LC 416 | Partition Equal Subset Sum | Medium | https://leetcode.com/problems/partition-equal-subset-sum/ | solutions/dynamic-programming-1d/237-partition-equal-subset-sum
+238 | LC 279 | Perfect Squares | Medium | https://leetcode.com/problems/perfect-squares/ | solutions/dynamic-programming-1d/238-perfect-squares
+239 | LC 377 | Combination Sum IV | Medium | https://leetcode.com/problems/combination-sum-iv/ | solutions/dynamic-programming-1d/239-combination-sum-iv
+240 | LC 740 | Delete and Earn | Medium | https://leetcode.com/problems/delete-and-earn/ | solutions/dynamic-programming-1d/240-delete-and-earn
+241 | LC 343 | Integer Break | Medium | https://leetcode.com/problems/integer-break/ | solutions/dynamic-programming-1d/241-integer-break
+242 | LC 673 | Number of Longest Increasing Subsequence | Medium | https://leetcode.com/problems/number-of-longest-increasing-subsequence/ | solutions/dynamic-programming-1d/242-number-of-longest-increasing-subsequence
+243 | LC 918 | Maximum Sum Circular Subarray | Medium | https://leetcode.com/problems/maximum-sum-circular-subarray/ | solutions/dynamic-programming-1d/243-maximum-sum-circular-subarray
+244 | LC 2140 | Solving Questions With Brainpower | Medium | https://leetcode.com/problems/solving-questions-with-brainpower/ | solutions/dynamic-programming-1d/244-solving-questions-with-brainpower
+245 | LC 983 | Min Cost For Tickets | Medium | https://leetcode.com/problems/minimum-cost-for-tickets/ | solutions/dynamic-programming-1d/245-min-cost-for-tickets
+246 | LC 309 | Best Time to Buy and Sell Stock with Cooldown | Medium | https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/ | solutions/dynamic-programming-1d/246-best-time-to-buy-and-sell-stock-with-cooldown
+247 | LC 122 | Best Time to Buy and Sell Stock II | Medium | https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/ | solutions/dynamic-programming-1d/247-best-time-to-buy-and-sell-stock-ii
+248 | LC 123 | Best Time to Buy and Sell Stock III | Hard | https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/ | solutions/dynamic-programming-1d/248-best-time-to-buy-and-sell-stock-iii
+249 | LC 188 | Best Time to Buy and Sell Stock IV | Hard | https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/ | solutions/dynamic-programming-1d/249-best-time-to-buy-and-sell-stock-iv
+250 | LC 509 | Fibonacci Number | Easy | https://leetcode.com/problems/fibonacci-number/ | solutions/dynamic-programming-1d/250-fibonacci-number

@@ -1,0 +1,2 @@
+# Standard library only. Kept for local tooling conventions.
+# python>=3.10

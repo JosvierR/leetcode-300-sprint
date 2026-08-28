@@ -1,0 +1,22 @@
+# Binary Search (20 problems)
+
+081 | LC 704 | Binary Search | Easy | https://leetcode.com/problems/binary-search/ | solutions/binary-search/081-binary-search
+082 | LC 74 | Search a 2D Matrix | Medium | https://leetcode.com/problems/search-a-2d-matrix/ | solutions/binary-search/082-search-a-2d-matrix
+083 | LC 875 | Koko Eating Bananas | Medium | https://leetcode.com/problems/koko-eating-bananas/ | solutions/binary-search/083-koko-eating-bananas
+084 | LC 153 | Find Minimum in Rotated Sorted Array | Medium | https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/ | solutions/binary-search/084-find-minimum-in-rotated-sorted-array
+085 | LC 33 | Search in Rotated Sorted Array | Medium | https://leetcode.com/problems/search-in-rotated-sorted-array/ | solutions/binary-search/085-search-in-rotated-sorted-array
+086 | LC 981 | Time Based Key Value Store | Medium | https://leetcode.com/problems/time-based-key-value-store/ | solutions/binary-search/086-time-based-key-value-store
+087 | LC 4 | Median of Two Sorted Arrays | Hard | https://leetcode.com/problems/median-of-two-sorted-arrays/ | solutions/binary-search/087-median-of-two-sorted-arrays
+088 | LC 35 | Search Insert Position | Easy | https://leetcode.com/problems/search-insert-position/ | solutions/binary-search/088-search-insert-position
+089 | LC 162 | Find Peak Element | Medium | https://leetcode.com/problems/find-peak-element/ | solutions/binary-search/089-find-peak-element
+090 | LC 81 | Search in Rotated Sorted Array II | Medium | https://leetcode.com/problems/search-in-rotated-sorted-array-ii/ | solutions/binary-search/090-search-in-rotated-sorted-array-ii
+091 | LC 34 | Find First and Last Position of Element in Sorted Array | Medium | https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/ | solutions/binary-search/091-find-first-and-last-position-of-element-in-sorted-array
+092 | LC 1011 | Capacity To Ship Packages Within D Days | Medium | https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/ | solutions/binary-search/092-capacity-to-ship-packages-within-d-days
+093 | LC 410 | Split Array Largest Sum | Hard | https://leetcode.com/problems/split-array-largest-sum/ | solutions/binary-search/093-split-array-largest-sum
+094 | LC 1482 | Minimum Number of Days to Make m Bouquets | Medium | https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/ | solutions/binary-search/094-minimum-number-of-days-to-make-m-bouquets
+095 | LC 2300 | Successful Pairs of Spells and Potions | Medium | https://leetcode.com/problems/successful-pairs-of-spells-and-potions/ | solutions/binary-search/095-successful-pairs-of-spells-and-potions
+096 | LC 1539 | Kth Missing Positive Number | Easy | https://leetcode.com/problems/kth-missing-positive-number/ | solutions/binary-search/096-kth-missing-positive-number
+097 | LC 852 | Peak Index in a Mountain Array | Medium | https://leetcode.com/problems/peak-index-in-a-mountain-array/ | solutions/binary-search/097-peak-index-in-a-mountain-array
+098 | LC 658 | Find K Closest Elements | Medium | https://leetcode.com/problems/find-k-closest-elements/ | solutions/binary-search/098-find-k-closest-elements
+099 | LC 69 | Sqrt(x) | Easy | https://leetcode.com/problems/sqrtx/ | solutions/binary-search/099-sqrtx
+100 | LC 374 | Guess Number Higher or Lower | Easy | https://leetcode.com/problems/guess-number-higher-or-lower/ | solutions/binary-search/100-guess-number-higher-or-lower
