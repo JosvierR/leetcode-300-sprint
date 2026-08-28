@@ -36,7 +36,7 @@ def replace_marker_block(text: str, name: str, body: str) -> str:
 
 def render_progress_table(problems: list[dict], solved_by_category: dict[str, int]) -> str:
     lines = [
-        "| Category                           | Personal Progress | Total |",
+        "| Category                           |        Completed | Total |",
         "| ---------------------------------- | ----------------: | ----: |",
     ]
     totals: dict[str, int] = {}

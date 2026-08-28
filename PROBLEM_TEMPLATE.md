@@ -93,4 +93,4 @@ See `my_solution.py`.
 
 `TODO`, `ATTEMPTED`, `REVIEW`, `SOLVED`, `MASTERED`.
 
-`reference_solution.py` does not change status. Only personal work does.
+`reference_solution.py` does not change status. Only work you do yourself should.

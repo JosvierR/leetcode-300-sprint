@@ -1,25 +1,25 @@
 # Contributing
 
-This repository is a personal study tracker and an independently written answer key. The two roles must stay separate.
+This repository is a public study resource. Keep it useful for people who are learning interview patterns.
 
-## The two solution files
+## Solutions
 
-- `reference_solution.py` is a prepared study implementation. It already exists for every problem.
-- `my_solution.py` is reserved for the code I write after I solve the problem on LeetCode.
+- `reference_solution.py` is the shared interview-quality answer. Fix it if you find a bug.
+- `my_solution.py` is a study copy of that answer so the viewer can show working code. Learners may replace it with their own LeetCode Accepted solutions.
 
-Do not paste reference code into `my_solution.py`. Do not mark a problem `SOLVED` just because the reference file exists.
+Do not mark a problem `SOLVED` only because a reference implementation exists.
 
-## Personal status
+## Progress (optional, local forks)
 
-Update `Personal Status` in the problem README after you work on it:
+If you fork the repo to track your own work, update `Personal Status` in the problem README:
 
 | Status | Use it when |
 | ------ | ----------- |
-| `TODO` | Not attempted. |
-| `ATTEMPTED` | Tried, not finished. |
-| `REVIEW` | Needed a hint or opened the reference. |
-| `SOLVED` | Produced an Accepted solution and understand it. |
-| `MASTERED` | Solved it again later without this repo. |
+| `TODO` | Not attempted |
+| `ATTEMPTED` | Tried, not finished |
+| `REVIEW` | Needed a hint or opened the reference |
+| `SOLVED` | Produced an Accepted solution and understands it |
+| `MASTERED` | Solved it again later without this repo |
 
 Then run:
 
@@ -29,13 +29,13 @@ python scripts/update_progress.py
 
 Only `SOLVED` and `MASTERED` count toward the totals in the root README.
 
-## What belongs in a problem README
+## Problem READMEs
 
 Follow [PROBLEM_TEMPLATE.md](PROBLEM_TEMPLATE.md). Explanations must be original. Do not paste LeetCode statements, editorials, or premium content.
 
 ## Changing reference code
 
-If a reference implementation is wrong, fix it, and keep the interview-quality bar:
+Keep the interview-quality bar:
 
 - Correct
 - Readable
@@ -48,7 +48,3 @@ Run:
 ```bash
 python scripts/validate_repo.py
 ```
-
-## Adding notes
-
-Personal review checkboxes at the bottom of each problem README are for my own use. Leave them as checkboxes; `update_progress.py` does not read them.

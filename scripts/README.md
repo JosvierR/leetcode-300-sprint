@@ -33,7 +33,7 @@ Reads `Personal Status` from each problem README, then updates:
 - `problems.csv`
 - the progress table and checkboxes in the root `README.md`
 
-Only `SOLVED` and `MASTERED` count as personal completion. A present `reference_solution.py` is ignored.
+Only `SOLVED` and `MASTERED` count as completed. A present `reference_solution.py` is ignored.
 
 ## Study viewer (answerscode)
 

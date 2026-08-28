@@ -1,6 +1,6 @@
 # answerscode viewer
 
-Local UI for the 300-problem study repo.
+Local UI for browsing all 300 problems, explanations, and Python solutions.
 
 ## Run
 
@@ -25,7 +25,7 @@ If 8765 is already taken, the server uses the next free port and prints it.
 - Click a problem
 - Left: explanation
 - Right: terminal with syntax-colored Python
-- Tabs: `reference_solution.py` and `my_solution.py` (auto-filled working solution)
+- Tabs: `reference_solution.py` and `my_solution.py`
 - Copy copies the visible file
 
 Keys: `/` focuses search. `j` / `k` or arrow keys move through the list.

@@ -1,84 +1,72 @@
 # answerscode
 
-A structured collection of 300 data structures and algorithms problems organized around the patterns that repeatedly appear in software engineering interviews.
+300 interview-style algorithm problems with original explanations, Python solutions, and a local viewer. Use it as a study companion while you solve the same problems on LeetCode.
 
-## Run the viewer
+The set is grouped by the patterns that show up most often in software engineering interviews: hashing, two pointers, sliding window, stacks, binary search, linked lists, trees, graphs, backtracking, tries, dynamic programming, and more.
+
+## Quick start
 
 ```bash
+git clone https://github.com/JosvierR/leetcode-300-sprint.git
+cd leetcode-300-sprint
 python scripts/serve_viewer.py
 ```
 
-Then open the URL printed in the terminal, usually:
+Open the URL printed in the terminal (usually http://127.0.0.1:8765/). If that port is taken, the server chooses the next free one.
 
-http://127.0.0.1:8765/
+The viewer lists every problem. Search or filter, then read the explanation on the left and the syntax-highlighted Python on the right.
 
-If that port is busy, the app picks the next free port automatically.
+No extra packages are required. Python 3.10+ is enough.
 
-Left pane: explanation. Right pane: terminal-style Python solution. My Solution is auto-filled from the reference so you can read a working answer immediately.
+## What you get
 
-This repository contains two implementations for each exercise:
+Each of the 300 problems has its own folder with:
 
-`reference_solution.py` is the prepared study answer.
+- **`README.md`** — original notes: pattern, brute force, interview solution, why it works, walkthrough, complexity, edge cases, common mistakes
+- **`reference_solution.py`** — interview-quality Python 3 reference
+- **`my_solution.py`** — a study copy of that solution so the viewer can show working code immediately; replace it with your own Accepted submission when you solve the problem on LeetCode
 
-`my_solution.py` is auto-filled from that reference for the viewer. It is a study copy, not proof that I solved the problem myself. Personal completion still starts at 0 / 300 until I mark problems SOLVED after doing them on LeetCode.
+Titles, difficulties, and canonical URLs are included. LeetCode problem statements and official editorials are not copied.
 
-Progress below tracks my personal completion, not the existence of the reference implementations.
+## How to learn from this repo
 
-## Why two solution files?
+1. Start the viewer with `python scripts/serve_viewer.py`.
+2. Pick a category from [STUDY_GUIDE.md](STUDY_GUIDE.md) or go in order from 001.
+3. Open the LeetCode link and attempt the problem yourself first.
+4. Come back here to compare approaches, not to skip the struggle.
+5. Optionally paste your Accepted code into `my_solution.py` and set `Personal Status` in that problem's README.
+6. Run `python scripts/update_progress.py` to refresh your local checklist.
 
-Every problem directory has both files on purpose:
+Looking at a reference before trying the problem will make the pattern stick less. Use this repo as the answer key after an honest attempt.
 
-- **`reference_solution.py`** is an answer key. It was generated while this repository was prepared so I can review an interview-quality approach after I have attempted the problem myself.
-- **`my_solution.py`** is auto-filled from the reference for the answerscode viewer. Treat it as a study copy. Swap in your own Accepted LeetCode code when you solve it independently.
+## Progress statuses
 
-Do not treat a reference implementation as personal work. If I needed the reference to finish, the honest status is `REVIEW`, not `SOLVED`.
-
-## How I use this repository
-
-1. Run `python scripts/serve_viewer.py` to browse explanations and reference code.
-2. Run `python scripts/next_problem.py` to get the next unfinished problem.
-3. Open the linked LeetCode page and solve it independently.
-4. After I get Accepted, paste my code into `my_solution.py`.
-5. Compare with `reference_solution.py` and the problem README.
-6. Update `Personal Status` in that problem's README.
-7. Run `python scripts/update_progress.py` to refresh totals.
-
-I study the problems on LeetCode. This repo is the answer key, the notes, and the tracker.
-
-## Personal status
-
-Statuses describe **my** work only.
+Fork the repo and track your own work. Statuses live in each problem README:
 
 | Status | Meaning |
 | ------ | ------- |
-| `TODO` | I have not attempted the problem. |
-| `ATTEMPTED` | I tried but could not complete it. |
-| `REVIEW` | I needed meaningful help or inspected the reference. |
-| `SOLVED` | I produced an Accepted solution and understand the approach. |
-| `MASTERED` | I later solved it again from scratch without this repository. |
+| `TODO` | Not attempted yet |
+| `ATTEMPTED` | Tried, not finished |
+| `REVIEW` | Needed a hint or read the reference |
+| `SOLVED` | Produced an Accepted solution and understands it |
+| `MASTERED` | Solved it again later without this repo |
 
-Only `SOLVED` and `MASTERED` count toward personal completion.
-
-Starting point:
-
-- TODO: 300
-- SOLVED: 0
-- MASTERED: 0
+Only `SOLVED` and `MASTERED` count as completed in the table below.
 
 ## Difficulty mix
 
-Verified against current public LeetCode metadata:
+Verified against public LeetCode metadata:
 
 - Easy: 69
 - Medium: 199
 - Hard: 32
 
-Difficulties can change on LeetCode. Re-check the problem page if a label looks stale.
+LeetCode sometimes changes difficulty labels. Trust the problem page if a label looks stale.
 
-## Personal progress
+## Progress
 
 <!-- PROGRESS_TABLE_START -->
-| Category                           | Personal Progress | Total |
+| Category                           |        Completed | Total |
 | ---------------------------------- | ----------------: | ----: |
 | Arrays & Hashing                   |                 0 |   30 |
 | Two Pointers                       |                 0 |   15 |
@@ -457,8 +445,8 @@ leetcode-300-sprint/
 Each problem lives in `solutions/<pattern>/<sprint>-<slug>/` and always contains:
 
 - `README.md` — original study notes
-- `reference_solution.py` — prepared reference implementation
-- `my_solution.py` — my personal implementation (placeholder until I solve it)
+- `reference_solution.py` — interview-quality reference implementation
+- `my_solution.py` — study copy of the solution (replace with your own code as you go)
 
 ## Scripts
 
@@ -478,8 +466,12 @@ See [scripts/README.md](scripts/README.md) for details.
 
 ## Study order
 
-The 300 problems are already ordered by pattern. Stay inside a category until the ideas feel automatic, then move on. [STUDY_GUIDE.md](STUDY_GUIDE.md) explains how to recognize each pattern in an interview.
+Problems are ordered by pattern. Stay in a category until the idea feels automatic, then move on. [STUDY_GUIDE.md](STUDY_GUIDE.md) explains how to recognize each pattern in an interview.
+
+## Contributing
+
+Fixes to explanations or reference code are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). Keep solutions readable and interview-quality. Do not paste LeetCode statements, editorials, or premium content.
 
 ## License and sources
 
-Problem titles, numbers, difficulties, and canonical URLs are used for identification. Problem statements, official editorials, and premium content are not copied here. Explanations and reference code in this repository are independently written.
+Problem titles, numbers, difficulties, and canonical URLs are used for identification only. Problem statements, official editorials, and premium content are not copied. Explanations and reference implementations in this repository are independently written.
